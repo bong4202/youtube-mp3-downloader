@@ -4,6 +4,8 @@ Cross-platform YouTube playlist and video downloader that exports MP3 audio.
 
 A small cross-platform desktop app that downloads YouTube playlists or individual videos and converts their audio to MP3.
 
+> **Spotify note:** Spotify links may work through yt-dlp, but Spotify support has not been tested or verified.
+
 ## Features
 
 - Playlist and single-video modes
